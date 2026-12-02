@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/competition/best-racing-game-20261202-2000)](https://make.fun/c/best-racing-game-20261202-2000)
-[![make.fun rank](https://make.fun/badge/rank/best-racing-game-20261202-2000/makefun-racing-game)](https://make.fun/c/best-racing-game-20261202-2000)
-[![make.fun reward](https://make.fun/badge/reward/best-racing-game-20261202-2000)](https://make.fun/c/best-racing-game-20261202-2000)
+[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+[![make.fun rank](https://make.fun/badge/best-racing-game-20261202-2000/mikaelkarlmax/makefun-racing-game/rank.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+[![make.fun reward](https://make.fun/badge/best-racing-game-20261202-2000/mikaelkarlmax/makefun-racing-game/reward.svg)](https://make.fun/c/best-racing-game-20261202-2000)
 
 # EMBER COAST GP — Make the Best Racing Game
 
